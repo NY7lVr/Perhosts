@@ -1,0 +1,15 @@
+adx.ads.oppomobile.com
+conf.dc.oppomobile.com
+conn1.oppomobile.com
+conn2.oppomobile.com
+data.ads.oppomobile.com
+dragate.dc.oppomobile.com
+event.dc.oppomobile.com
+i.magzine.oppomobile.com
+log-eap.coloros.com
+api.dns.oppomobile.com
+stat.dc.oppomobile.com
+api-snake.oppomobile.com
+feedback.oppomobile.com
+dzbkjh2.myoppo.com
+dzbkindex.myoppo.com
