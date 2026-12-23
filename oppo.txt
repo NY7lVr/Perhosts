@@ -13,3 +13,4 @@ api-snake.oppomobile.com
 feedback.oppomobile.com
 dzbkjh2.myoppo.com
 dzbkindex.myoppo.com
+httpdns.push.oppomobile.com
